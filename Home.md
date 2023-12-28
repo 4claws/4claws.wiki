@@ -4,7 +4,7 @@ Welcome to the 4claws wiki!
 test
 </summary>
 <img src="
-<img style="display: block;-webkit-user-select: none;margin: auto;background-color: hsl(0, 0%, 90%);transition: background-color 300ms;" src="file:///C:/Users/admin/OneDrive/Desktop/test1.jpg"> </p> </detail>
+<img alt="test1.jpg" src="https://github.com/4claws/4claws/blob/main/test1.jpg?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> </p> </detail>
 
 
 <details open="">
